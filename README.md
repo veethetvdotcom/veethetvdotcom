@@ -23,3 +23,7 @@
 
 ![image](https://64.media.tumblr.com/40e51b061a56421a88ca2b03309c5fd5/61acd3cb645b73b4-9a/s540x810/eb6ef9d2118b4c80c37a81b3dcec4651b21692a7.pnj) 
 ![image](https://64.media.tumblr.com/97d1ffb92dc8753e71114c180b9039bf/61acd3cb645b73b4-34/s540x810/2b5ef035627caad215e6641c6154dd539c3933cc.pnj)
+
+<p align="center"> 
+⠀⠀⠀⠀⠀　 ⠀ ➼ ⠀ ⠀ i'll fix ts later ,, wip 　⏖ 
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀︶⠀⠀ponytown's vee version 1⠀ ݁⠀⠀⠀⠀ 𓂂　 
