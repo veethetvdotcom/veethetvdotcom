@@ -18,3 +18,8 @@
 <p align="center"> 　ships int please!　ㅤ♡　shellvision dni　
 
 ![image](https://64.media.tumblr.com/ffa0f0f9fb3a3e990dd3ab8fb13611fa/28fd7d59ad0e1ee8-b6/s500x750/362263574dff6af9bb34dde060fb15506b460af1.pnj)
+
+![image](https://64.media.tumblr.com/0aaf14e9b4a38cda309cb8287a850d0b/e0bbc6405cd69338-5e/s250x400/70d6946ec83f4956dd11ebc40b568ddd4b7018d2.gifv) 
+
+![image](https://64.media.tumblr.com/40e51b061a56421a88ca2b03309c5fd5/61acd3cb645b73b4-9a/s540x810/eb6ef9d2118b4c80c37a81b3dcec4651b21692a7.pnj) 
+![image](https://64.media.tumblr.com/97d1ffb92dc8753e71114c180b9039bf/61acd3cb645b73b4-34/s540x810/2b5ef035627caad215e6641c6154dd539c3933cc.pnj)
